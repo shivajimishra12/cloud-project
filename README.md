@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 - **Project Name:** CloudWise
-- **Name / Roll Number:** [Your Name] / [Your Roll Number]
+- **Name / Roll Number:** SHIVAJI / 2500320101076
 - **Problem Chosen:** Problem 2 — CloudWise
 - **Summary:** Cloud service-model advisor, cost comparator, and 24-hour elasticity simulator on ABES Cloud.
 
@@ -48,9 +48,9 @@ Endpoints:
 - `GET /api/scenarios/[id]`
 
 ## 7. Important Links
-- Live Demo: `[Add Vercel URL]`
-- Health Check: `[Add Vercel URL]/health`
-- GitHub Repo: `[Add GitHub URL]`
+- Live Demo: https://cloud-project-five-steel.vercel.app
+- Health Check: https://cloud-project-five-steel.vercel.app/health
+- GitHub Repo: https://github.com/shivajimishra12/cloud-project
 - Demo Video: `[Add Unlisted YouTube/Drive URL]`
 
 ## 8. Declaration
